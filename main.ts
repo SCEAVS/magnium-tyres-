@@ -75,13 +75,11 @@
  * 
  * ========================================
  */
-/**
- * ========================================
- * 
- * INITIALIZATION
- * 
- * ========================================
- */
+// ========================================
+// 
+// INITIALIZATION
+// 
+// ========================================
 function setContinuousServo (channel: number, speed: number) {
     angle = 90 + speed * 0.9
     setServo(channel, angle)
@@ -205,18 +203,18 @@ function clawClose () {
     setServo(SERVO_CLAW_GRIP, clawGripPos)
 }
 let distance2 = 0
-let pwmVal = 0
 let motorReg = 0
 let reg = 0
-let pulse = 0
 let distance = 0
 let angle = 0
 let clawGripPos = 0
 let currentSpeed = 0
 let SERVO_CLAW_GRIP = 0
 let MOT_REG_BASE = 0
-let CHIP_ADDRESS = 0
 let SERVO_PLATFORM = 0
+let CHIP_ADDRESS = 0
+let pulse = 0
+let pwmVal = 0
 radio.setGroup(33)
 radio.setTransmitPower(7)
 CHIP_ADDRESS = 108
